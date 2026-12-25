@@ -1,0 +1,9 @@
+# Replace the built-in Workspace browser with this fork, which adds the
+# WorkSpace (recent sessions) grouping mode. The original entry's slots,
+# services, locale namespace, and persisted view store are all re-registered.
+- id: ui-workspace
+  name: '@deepseek-ai/dsh-client-ui-workspace'
+  disabled: true
+- insert:
+    - id: ui-workspace-recent
+      name: dsh-workspace-recent

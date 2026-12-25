@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "WorkSpace (recent sessions)",
+    "description": "Adds a WorkSpace grouping mode ordered by each Workspace's newest visible Session."
+  }
+}
