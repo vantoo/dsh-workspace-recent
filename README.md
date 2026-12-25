@@ -16,7 +16,13 @@ This bundle is a fork of the 0.3.0-rc.5 built-in `@deepseek-ai/dsh-client-ui-wor
 
 ## Install from GitHub
 
-In DSH 0.3.0-rc.5, open **Plugins → Add plugin** and enter:
+In DSH 0.3.0-rc.5, open **Plugins → Add plugin** and enter the repository URL:
+
+```
+https://github.com/vantoo/dsh-workspace-recent
+```
+
+or a commit-pinned spec (recommended if you want DSH's Git update flow):
 
 ```
 github:vantoo/dsh-workspace-recent#<commit-sha>
@@ -25,10 +31,23 @@ github:vantoo/dsh-workspace-recent#<commit-sha>
 or from the CLI:
 
 ```sh
-dsh plugin --profile <profile> add github:vantoo/dsh-workspace-recent#<commit-sha>
+dsh plugin --profile <profile> add https://github.com/vantoo/dsh-workspace-recent
 ```
 
-Pin a full commit SHA so a later push cannot silently change the installed code. The built `lib/` output is committed, so installation does not run a build script.
+The built `lib/` output is committed, so installation does not run a build script.
+
+## Update checking
+
+DSH only treats Git installs pinned to a full 40-character commit as updatable.
+To get version checks in **Plugins → Discover**, enable the experimental
+**Custom plugin index** bundle, then add this repository (or its root `index.json`)
+as an index source:
+
+- `https://github.com/vantoo/dsh-workspace-recent`
+- `https://raw.githubusercontent.com/vantoo/dsh-workspace-recent/main/index.json`
+
+`index.json` lists released commits. For a new release: bump the package version,
+commit, update `index.json`, push, and tag the commit (for example `v0.1.1`).
 
 ## Development
 

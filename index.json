@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "title": {
+    "en": "vantoo DSH plugins",
+    "zh": "vantoo DSH 插件"
+  },
+  "plugins": [
+    {
+      "name": "dsh-workspace-recent",
+      "title": {
+        "en": "WorkSpace (recent sessions)",
+        "zh": "按工作区（最近会话）"
+      },
+      "description": {
+        "en": "Adds a WorkSpace grouping mode ordered by each Workspace's newest visible Session.",
+        "zh": "新增按最新可见会话排序的工作区分组方式。"
+      },
+      "author": "vantoo",
+      "homepage": "https://github.com/vantoo/dsh-workspace-recent#readme",
+      "repository": {
+        "url": "https://github.com/vantoo/dsh-workspace-recent"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798212323,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/vantoo/dsh-workspace-recent",
+            "commit": "11d378b13e566b478957e194a34445a830841bf4"
+          },
+          "engines": {
+            "dsh": "0.3.0-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
